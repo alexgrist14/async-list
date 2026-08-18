@@ -1,0 +1,65 @@
+@use '../styles/variables' as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 13px;
+  color: $color-text-muted;
+}
+
+.textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid $color-border-strong;
+  border-radius: $radius-md;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  resize: vertical;
+
+  &:focus {
+    outline: none;
+    border-color: $color-accent;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.button {
+  padding: 9px 18px;
+  border: none;
+  border-radius: $radius-md;
+  background: $color-accent;
+  color: $color-surface;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background: $color-accent-hover;
+  }
+
+  &:disabled {
+    background: $color-accent-disabled;
+    cursor: not-allowed;
+  }
+}
+
+.counter {
+  font-size: 13px;
+  color: $color-text-subtle;
+}
+
+.error {
+  margin: 0;
+  font-size: 13px;
+  color: $color-danger;
+}

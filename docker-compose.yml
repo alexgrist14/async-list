@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      PORT: 3000
+      CONCURRENCY_PER_JOB: 5
+      MAX_DELAY_MS: 10000
+    ports:
+      - '3000:3000'
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - '8080:80'

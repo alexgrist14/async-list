@@ -1,0 +1,37 @@
+@use '../styles/variables' as *;
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: $radius-pill;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.pending {
+  background: $color-neutral;
+  color: $color-text-muted;
+}
+
+.in_progress {
+  background: $color-accent-soft;
+  color: $color-accent-text;
+}
+
+.completed,
+.success {
+  background: $color-success-soft;
+  color: $color-success;
+}
+
+.error,
+.failed {
+  background: $color-danger-soft;
+  color: $color-danger;
+}
+
+.cancelled {
+  background: $color-warning-soft;
+  color: $color-warning;
+}

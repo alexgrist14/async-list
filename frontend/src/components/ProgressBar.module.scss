@@ -1,0 +1,27 @@
+@use '../styles/variables' as *;
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.track {
+  flex: 1;
+  height: 8px;
+  border-radius: $radius-sm;
+  background: $color-neutral;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: $color-accent;
+  transition: width 0.3s ease;
+}
+
+.caption {
+  font-size: 13px;
+  color: $color-text-muted;
+  white-space: nowrap;
+}

@@ -1,0 +1,56 @@
+@use '../styles/variables' as *;
+
+.wrapper {
+  overflow-x: auto;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+
+  th {
+    padding: 9px 12px;
+    text-align: left;
+    font-weight: 500;
+    color: $color-text-muted;
+    background: $color-surface-muted;
+    border-bottom: 1px solid $color-border;
+    white-space: nowrap;
+  }
+
+  td {
+    padding: 9px 12px;
+    border-bottom: 1px solid $color-border-row;
+    vertical-align: middle;
+
+    &:last-child {
+      max-width: 260px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+}
+
+.url {
+  max-width: 340px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.code {
+  font-family: $font-mono;
+  white-space: nowrap;
+}
+
+.error {
+  color: $color-danger;
+}
